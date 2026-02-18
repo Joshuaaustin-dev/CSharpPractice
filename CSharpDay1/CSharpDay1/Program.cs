@@ -13,8 +13,8 @@ using CSharpDay1;
 //Console.WriteLine($"Hello user you are {name} and you are {age} years old.");
 
 //object practice
-Car car1 = new Car("Toyota", "Camry", "2005", 4);
-Motorcycle motorcycle1 = new Motorcycle("Harley-Davidson", "Sportster", "2010", false);
+Car car1 = new Car("Toyota", "Camry", 2025, "Blue", 4);
+Motorcycle motorcycle1 = new Motorcycle("Harley-Davidson", "Sportster", 2010, "Black", false);
 
 car1.Drive();
 motorcycle1.Drive();
